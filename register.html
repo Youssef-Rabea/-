@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>انضم إلينا | بنك الدم</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="assets_css_styles_Version2.css" />
+  
+  <style>
+    /* نفس الستايلات اللي كانت موجودة */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: 'Tajawal', sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      position: relative;
+      overflow-x: hidden;
+      padding: 40px 20px;
+    }
+    
+    .register-card {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      animation: slideInUp 0.6s ease;
+    }
+    
+    @keyframes slideInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .register-hero {
+      padding: 50px 40px;
+      background: linear-gradient(135deg, #e74c3c, #c0392b);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .register-hero .hero-icon {
+      font-size: 80px;
+      margin-bottom: 30px;
+      animation: pulse 2s infinite;
+    }
+    
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    
+    .register-hero h2 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+    
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 40px;
+    }
+    
+    .hero-stat {
+      text-align: center;
+      background: rgba(255,255,255,0.15);
+      padding: 15px;
+      border-radius: 20px;
+    }
+    
+    .hero-stat-number {
+      font-size: 1.8rem;
+      font-weight: 800;
+    }
+    
+    .register-form-section {
+      padding: 40px;
+      background: white;
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+    
+    .form-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    
+    .form-header h3 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #e74c3c, #c0392b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    .form-group {
+      margin-bottom: 20px;
+    }
+    
+    .form-group label {
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: block;
+    }
+    
+    .form-group label i {
+      margin-left: 8px;
+      color: #e74c3c;
+    }
+    
+    .form-control, .form-select {
+      border-radius: 15px;
+      border: 2px solid #eef2f7;
+      padding: 12px 15px;
+    }
+    
+    .form-control:focus, .form-select:focus {
+      border-color: #e74c3c;
+      box-shadow: 0 0 0 0.2rem rgba(231, 76, 60, 0.25);
+    }
+    
+    .btn-submit {
+      background: linear-gradient(135deg, #e74c3c, #c0392b);
+      border: none;
+      border-radius: 50px;
+      padding: 12px;
+      color: white;
+      font-weight: 600;
+      width: 100%;
+      transition: all 0.3s;
+    }
+    
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 20px rgba(231, 76, 60, 0.4);
+    }
+    
+    .alert-custom {
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+    
+    @media (max-width: 968px) {
+      .register-card {
+        grid-template-columns: 1fr;
+      }
+      .register-form-section {
+        max-height: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="register-card">
+  <!-- Left Side -->
+  <div class="register-hero">
+    <div class="hero-icon">
+      <i class="fas fa-hand-holding-heart"></i>
+    </div>
+    <h2>انضم لعائلة بنك الدم</h2>
+    <p>كن جزءاً من مجتمعنا الذي يساهم في إنقاذ الأرواح يومياً.</p>
+    
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-number">5000+</div>
+        <div class="hero-stat-label">متبرع</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">15000+</div>
+        <div class="hero-stat-label">حياة أنقذت</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">50+</div>
+        <div class="hero-stat-label">فرع</div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Right Side -->
+  <div class="register-form-section">
+    <div class="form-header">
+      <h3>إنشاء حساب جديد</h3>
+      <p>املأ البيانات التالية للانضمام إلينا</p>
+    </div>
+    
+    <form id="registerForm">
+      <div class="form-group">
+        <label><i class="fas fa-user"></i> الاسم الكامل</label>
+        <input type="text" id="regName" class="form-control" placeholder="أدخل اسمك الثلاثي" required>
+      </div>
+      
+      <div class="form-group">
+        <label><i class="fas fa-envelope"></i> البريد الإلكتروني</label>
+        <input type="email" id="regEmail" class="form-control" placeholder="example@domain.com" required>
+      </div>
+      
+      <div class="form-group">
+        <label><i class="fas fa-phone"></i> رقم الموبايل</label>
+        <input type="tel" id="regPhone" class="form-control" placeholder="01012345678">
+      </div>
+      
+      <div class="form-group">
+        <label><i class="fas fa-tint"></i> فئة الدم</label>
+        <select id="regBlood" class="form-select" required>
+          <option value="">اختر فئة الدم</option>
+          <option>O+</option><option>O-</option><option>A+</option><option>A-</option>
+          <option>B+</option><option>B-</option><option>AB+</option><option>AB-</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label><i class="fas fa-weight-scale"></i> الوزن (كجم)</label>
+        <input type="number" id="regWeight" class="form-control" placeholder="مثال: 70">
+      </div>
+      
+      <div class="form-group">
+        <label><i class="fas fa-lock"></i> كلمة المرور</label>
+        <input type="password" id="regPassword" class="form-control" placeholder="كلمة المرور (6 أحرف على الأقل)" required>
+      </div>
+      
+      <div class="form-group">
+        <label><i class="fas fa-check-circle"></i> تأكيد كلمة المرور</label>
+        <input type="password" id="regPassword2" class="form-control" placeholder="أعد إدخال كلمة المرور" required>
+      </div>
+      
+      <div class="form-group form-check">
+        <input type="checkbox" class="form-check-input" id="agreeTerms" required>
+        <label class="form-check-label">أوافق على الشروط والأحكام</label>
+      </div>
+      
+      <div id="registerError" class="alert alert-danger d-none alert-custom"></div>
+      <div id="registerSuccess" class="alert alert-success d-none alert-custom"></div>
+      
+      <button type="submit" class="btn-submit">
+        <i class="fas fa-user-plus"></i> إنشاء الحساب
+      </button>
+      
+      <div class="text-center mt-3">
+        <small>لديك حساب؟ <a href="login.html">تسجيل الدخول</a></small>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const form = document.getElementById('registerForm');
+  const errBox = document.getElementById('registerError');
+  const okBox = document.getElementById('registerSuccess');
+  
+  // Initialize users if not exists
+  if(!localStorage.getItem('users')){
+    localStorage.setItem('users', JSON.stringify([]));
+  }
+  
+  function setError(msg) {
+    errBox.textContent = msg;
+    errBox.classList.remove('d-none');
+    okBox.classList.add('d-none');
+  }
+  
+  function setSuccess(msg) {
+    okBox.textContent = msg;
+    okBox.classList.remove('d-none');
+    errBox.classList.add('d-none');
+  }
+  
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const name = document.getElementById('regName').value.trim();
+    const email = document.getElementById('regEmail').value.trim().toLowerCase();
+    const phone = document.getElementById('regPhone').value.trim();
+    const blood = document.getElementById('regBlood').value;
+    const weight = document.getElementById('regWeight').value;
+    const pass = document.getElementById('regPassword').value;
+    const pass2 = document.getElementById('regPassword2').value;
+    const agree = document.getElementById('agreeTerms').checked;
+    
+    // Validation
+    if (!name) {
+      setError('الرجاء إدخال الاسم الكامل');
+      return;
+    }
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setError('الرجاء إدخال بريد إلكتروني صحيح');
+      return;
+    }
+    if (!blood) {
+      setError('الرجاء اختيار فئة الدم');
+      return;
+    }
+    if (pass.length < 6) {
+      setError('كلمة المرور يجب أن تكون 6 أحرف على الأقل');
+      return;
+    }
+    if (pass !== pass2) {
+      setError('كلمتا المرور غير متطابقتين');
+      return;
+    }
+    if (!agree) {
+      setError('يجب الموافقة على الشروط والأحكام');
+      return;
+    }
+    
+    // Check if email exists
+    const users = JSON.parse(localStorage.getItem('users') || '[]');
+    if (users.find(u => u.email === email)) {
+      setError('البريد الإلكتروني مستخدم بالفعل');
+      return;
+    }
+    
+    // Create new user
+    const newUser = {
+      name,
+      email,
+      password: pass,
+      phone,
+      bloodType: blood,
+      weight: weight,
+      joinDate: new Date().toLocaleDateString('ar-EG'),
+      created: new Date().toISOString()
+    };
+    users.push(newUser);
+    localStorage.setItem('users', JSON.stringify(users));
+    
+    // Add to leaders
+    const leaders = JSON.parse(localStorage.getItem('leaders') || '[]');
+    if (!leaders.find(l => l.email === email)) {
+      leaders.push({
+        name,
+        blood: blood,
+        donations: 0,
+        points: 0,
+        email
+      });
+      localStorage.setItem('leaders', JSON.stringify(leaders));
+    }
+    
+    // Auto-login - SAVE USER DATA
+    const authUser = {
+      email: email,
+      name: name,
+      bloodType: blood,
+      joinDate: newUser.joinDate
+    };
+    
+    // Important: Save to localStorage
+    localStorage.setItem('authUser', JSON.stringify(authUser));
+    
+    // Verify it was saved
+    const savedUser = localStorage.getItem('authUser');
+    console.log('User saved:', savedUser);
+    
+    if (!savedUser) {
+      setError('حدث خطأ في حفظ البيانات. حاول مرة أخرى');
+      return;
+    }
+    
+    setSuccess('🎉 تم إنشاء الحساب بنجاح! جاري تحويلك...');
+    
+    // Redirect to index after 1.5 seconds
+    setTimeout(function() {
+      window.location.href = 'index.html';
+    }, 1500);
+  });
+</script>
+</body>
+</html>
